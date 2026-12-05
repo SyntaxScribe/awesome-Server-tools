@@ -42,6 +42,7 @@ A curated list of awesome tools and services for **server deployment, management
 - [Prometheus](https://prometheus.io/) – Metrics & alerting (CNCF).
 - [Grafana](https://grafana.com/) – Dashboards & visualization.
 - [Nagios](https://www.nagios.org/) – Classic host/service monitoring.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) – Self-hosted website uptime, response-time history, TLS and domain expiry monitoring.
 - [Zabbix](https://www.zabbix.com/) – Enterprise infra monitoring.
 - [Icinga](https://icinga.com/) – Modern Nagios fork + API.
 - [Netdata](https://www.netdata.cloud/) – Real-time per-second monitoring.
